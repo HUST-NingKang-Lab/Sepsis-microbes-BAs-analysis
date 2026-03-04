@@ -6,7 +6,6 @@ library(tidyverse)
 library(ggplot2)
 library(ggpubr)
 library(dplyr)
-library(vegan)
 
 
 ########loading data########
